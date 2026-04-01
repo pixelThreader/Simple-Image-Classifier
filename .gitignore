@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Project generated artifacts
+main/models/
+main/reports/
+main/data/sample/
+main/data/test/
+
+# Notebook and editor caches
+.ipynb_checkpoints/
+
+# OS files
+Thumbs.db
+Desktop.ini
